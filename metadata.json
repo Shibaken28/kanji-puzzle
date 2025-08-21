@@ -1,0 +1,5 @@
+{
+  "name": "Kanji Idiom Puzzle",
+  "description": "A time-attack puzzle game where you find 25 four-character idioms (Yojijukugo) from a 10x10 grid of 100 Kanji. Features a vast, curated library of idioms.",
+  "requestFramePermissions": []
+}
