@@ -152,7 +152,7 @@ export class KanjiPuzzleGame extends LitElement {
   private handleHintClick() {
     if (this.gameState !== 'playing' || this.hintedIndexes.length > 0) return;
 
-    this.elapsedTime += 30;
+    this.elapsedTime += 60;
     this.timePenaltyApplied = true;
     setTimeout(() => { this.timePenaltyApplied = false; }, 500);
     
@@ -341,7 +341,7 @@ export class KanjiPuzzleGame extends LitElement {
                 @click=${this.handleHintClick}
                 .disabled=${this.gameState !== 'playing' || this.hintedIndexes.length > 0 || this.foundSolutions.length === TOTAL_SOLUTIONS}
             >
-                ヒントを見る (+30秒)
+                ヒントを見る (+60秒)
             </button>
         </div>
     `;
